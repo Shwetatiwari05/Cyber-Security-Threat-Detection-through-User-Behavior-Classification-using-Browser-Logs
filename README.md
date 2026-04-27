@@ -18,7 +18,7 @@
 
 ## 📌 Overview
 
-UALRIS is a local cybersecurity tool that reads your **real Chrome browser history**, converts raw browsing logs into structured ML features, and classifies each session as **Normal** or **Suspicious** using machine learning.
+UALRIS is a local cybersecurity tool that reads your **real Chrome logs history**, converts raw browsing logs into structured ML features, and classifies each session as **Normal** or **Suspicious** using machine learning.
 
 It is designed to help:
 - 🔍 Security analysts monitor user behavior patterns
@@ -31,8 +31,8 @@ It is designed to help:
 
 ## ✨ Features
 
-- ✅ Extracts **real data** from Chrome's SQLite `History` database
-- ✅ Falls back gracefully to a manually exported `history.csv`
+- ✅ Extracts **real data** from Chrome's SQLite `logs` database
+- ✅ Falls back gracefully to a manually exported `logs.csv`
 - ✅ Automatic feature engineering — no manual labeling required
 - ✅ Trains and compares **3 ML models** (Random Forest, Decision Tree, Logistic Regression)
 - ✅ Auto-selects the best performing model
@@ -48,7 +48,7 @@ It is designed to help:
 ```
 browser_history_ml/
 │
-├── extract_history.py      # Phase 1 — Extract Chrome SQLite history → history.csv
+├── extract_history.py      # Phase 1 — Extract Chrome SQLite history → logs.csv
 ├── preprocess.py           # Phase 2 — Feature engineering → processed_history.csv
 ├── train_model.py          # Phase 3 — Train ML classifier → model.pkl
 ├── app.py                  # Phase 4 — Streamlit dashboard
